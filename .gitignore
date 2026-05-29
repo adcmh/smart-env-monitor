@@ -1,0 +1,25 @@
+# Keil编译产物
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.lnp
+*.sct
+*.dep
+*.lst
+*.map
+*.build_log.htm
+*.iex
+DebugConfig/
+
+# 用户配置
+*.uvoptx
+*.uvguix.*
+
+# 系统文件
+*.bak
+*.admin
+__pycache__/
